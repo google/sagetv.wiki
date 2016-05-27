@@ -63,7 +63,7 @@ This wiki is just getting started (on May 3 2016), so bear with us and check in 
 
     >./buildall.sh
 
-    If everything build successfully, you should end up with client and server bundles as both Debian packages  and gzipped tarballs (sagetv-{client|server}\_<build version>\_$JAVA_ARCH.{deb|tar.gz}).
+    If everything builds successfully, you should end up with client and server bundles as both Debian packages  and gzipped tarballs (sagetv-{client|server}\_<build version>\_$JAVA_ARCH.{deb|tar.gz}).
 
 
 ###3. Where can I find out more information?  
