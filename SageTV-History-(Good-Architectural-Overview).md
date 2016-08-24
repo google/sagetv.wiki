@@ -1,3 +1,5 @@
+##In the beginning..
+
 It all started back in the fall of 2001, I was tired of working for others and wanted to do my own thing. I had a video capture card, could write good code and loved to watch TV....so I decided to create my own DVR software. The theory being that if I liked it, then other tech geeks would like it and I could build a business from there. :)
 
 The first version, which was called TVMaster, was written in Java as a wrapper around the ATI Media Player using an ATI All-in-Wonder card.  I also built my own IRBlaster for channel changing and used the IRMan serial infrared receiver for remote control. We (my brother and myself) formed an LLC in the Spring of 2002. The alpha/beta testing for SageTV 1.0 (and SageTV Recorder, now defunct) started in the fall of 2002. The product went on sale March 1st, 2003. At that time we did charge for programming guide data, but that ended within a couple months to become part of the product's overall cost.
