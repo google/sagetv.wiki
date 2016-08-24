@@ -1,4 +1,4 @@
-##In the beginning..
+###In the beginning..
 
 It all started back in the fall of 2001, I was tired of working for others and wanted to do my own thing. I had a video capture card, could write good code and loved to watch TV....so I decided to create my own DVR software. The theory being that if I liked it, then other tech geeks would like it and I could build a business from there. :)
 
