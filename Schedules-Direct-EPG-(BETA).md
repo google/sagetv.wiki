@@ -1,4 +1,3 @@
-# Schedules Direct EPG (BETA)
 Schedules Direct EPG support is currently a beta feature in SageTV. This means that while the code has been tested and is working, you may encounter problems that will require enabling and collecting logs. Usage may also result in missing EPG data, airings or entire channels. I recommend [turning on logging](https://forums.sagetv.com/forums/showthread.php?p=149076#post149076) before attempting to use this feature.
 
 ## What do I need to get started?
