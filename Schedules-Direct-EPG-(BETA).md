@@ -78,7 +78,7 @@ This will enable full logging of all communications between Schedules Direct and
  * If you want all of the airings to be downloaded again, you can delete this file. Deleting sdmd5prog is not needed if this is your goal.
 
 ## Default Settings
-* By default the program IDs (External IDs) are converted into the format that SageTV's built in EPG provides so if you are converting from that EPG solution over to Schedules Direct, you should have very few issues with previously watched recordings being scheduled to record again.
+* By default the program IDs (External IDs) are converted into the format that SageTV's original built in EPG (WarlockRipper) provides so if you are converting from that EPG solution over to Schedules Direct, you should have very few issues with previously watched recordings being scheduled to record again.
  * You can disable this behavior by changing `sdepg_core/sagetv_compat=true` to `sdepg_core/sagetv_compat=false` in Sage.properties.
 * When channels numbers are downloaded from Schedules Direct and are less than 100, they are prepended with zeros (Ex. 001). By default, those prepended zeros are removed.
  * You can disable this behavior by changing `sdepg_core/remove_leading_zeros=true` to `sdepg_core/remove_leading_zeros=false` in Sage.properties.
