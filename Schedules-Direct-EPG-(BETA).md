@@ -32,6 +32,7 @@ If you have never used Schedules Direct before, you will need to at the very lea
 
 ## How do I configure SageTV to use a lineup I have added to my Schedules Direct account?
 Any lineup that you want to use in SageTV must remain added to your Schedules Direct account. These steps assume that you are already [logged into your account through SageTV](#how-do-i-configure-sagetv-to-use-schedules-direct) and you are on the screen showing the lineups currently added to your account.
+
 1. Select the lineup you would like to use for this capture device.
 2. Select Use Lineup.
 
