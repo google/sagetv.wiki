@@ -38,6 +38,7 @@ Any lineup that you want to use in SageTV must remain added to your Schedules Di
 
 ## How do I remove a lineup from my Schedules Direct account?
 These steps assume that you are already [logged into your account through SageTV](#how-do-i-configure-sagetv-to-use-schedules-direct) and you are on the screen showing the lineups currently added to your account.
+
 1. Select the lineup you would like to remove.
 2. Select Remove Lineup.
  * If you try to remove a lineup that is in use by a capture device other than the one you are currently configuring, you will receive a warning that will give you one last chance to not remove the lineup.
