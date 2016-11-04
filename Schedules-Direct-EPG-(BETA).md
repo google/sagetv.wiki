@@ -63,7 +63,7 @@ This will enable full logging of all communications between Schedules Direct and
 
 ## What are these new files in my SageTV folder?
 * sd_epg.log / sd_epg.log.old
- * If you have [enabled JSON logging](https://github.com/google/sagetv/wiki/_new#how-do-i-enable-json-logging) you will see this file. It will contain all of the communications between Schedules Direct and SageTV.
+ * If you have [enabled JSON logging](#how-do-i-enable-json-logging) you will see this file. It will contain all of the communications between Schedules Direct and SageTV.
 * sdauth
  * Contains your username and password for authentication with Schedules Direct.
  * If you delete this file, you will need to enter your username and password again.
