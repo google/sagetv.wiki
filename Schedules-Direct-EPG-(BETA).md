@@ -10,7 +10,7 @@ Schedules Direct EPG support is currently a beta feature in SageTV. This means t
  * Note that if you are using a custom STV, you may need to change back to the default STV to be able to see this option.
  * ![Schedules Direct selected](https://cloud.githubusercontent.com/assets/4162345/18810491/c85d4b96-8265-11e6-80aa-870d2510b7ab.PNG)
 2. The first time you select this option, you will be prompted for your username and then your password.
- * Note that on some platforms number-text entry may be enabled by default, so make sure you are entering the numbers and letters you intended to when entering your username and password.
+ * **Make sure you are looking at the screen when typing in your password, especially if your password contains numbers because on some platforms number-text entry is enabled by default. In those cases, you will need to press the number key a few times to select the number instead of a letter.**
  * Subsequent selections of this option will give you the option to continue with your saved username and password or change them.
 
 ## How do I add a new lineup to my Schedules Direct account?
