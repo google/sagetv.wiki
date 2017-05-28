@@ -1,12 +1,12 @@
 Schedules Direct EPG support is currently a beta feature in SageTV. This means that while the code has been tested and is working, you may encounter problems that will require enabling and collecting logs. Usage may also result in missing EPG data, airings or entire channels. I recommend [turning on logging](https://forums.sagetv.com/forums/showthread.php?p=149076#post149076) before attempting to use this feature.
 
 ## What do I need to get started?
-* An active Schedules Direct subscription. (or trial)
+* An active Schedules Direct subscription or trial.
   * Visit the Schedules Direct [website](http://www.schedulesdirect.org/) to sign up.
 * SageTV 9.0.8.423 or greater installed.
 
 ## How do I configure SageTV to use Schedules Direct?
-1. To use Scheduled Direct you need to select it when asked what source you would like to use for Program Guide data.
+1. To use Schedules Direct you need to select it when asked what source you would like to use for Program Guide data.
     * Note that if you are using a custom STV, you may need to change back to the default STV to be able to see this option.
     * ![Schedules Direct selected](https://cloud.githubusercontent.com/assets/4162345/18810491/c85d4b96-8265-11e6-80aa-870d2510b7ab.PNG)
 2. The first time you select this option, you will be prompted for your username and then your password.
