@@ -20,6 +20,7 @@ If you have never used Schedules Direct before, you will need to at the very lea
     * ![Need to add Schedules Direct lineup](https://cloud.githubusercontent.com/assets/4162345/18810629/60da028a-8269-11e6-9e72-a9f4f8517a6b.PNG)
 2. If this is not the first time you have added a lineup to your account on this SageTV server, you will be asked if you would like to use your last region, country and postal code selections. If you choose to use these selections you will be taken to step 6. Otherwise, you will be taken to the region selection screen.
 3. Select your region. If you are unsure of your region, you can select any region and go back if you do not see your country.
+    * If you know the ID of the lineup you want to add select Add lineup by ID... This is an advanced feature that most users will never need to use added in 9.1.6.
 4. Select your country.
 5. If you live in a country that only has one postal code, you will immediately be taken to step 6. Otherwise, you will need to enter your postal code.
     * Postal codes are validated against a regular expression provided by Schedules Direct. If you believe you are entering a valid postal code and SageTV is rejecting it, you can try [disabling this check](#how-do-i-disable-the-postal-code-regex-verification).
