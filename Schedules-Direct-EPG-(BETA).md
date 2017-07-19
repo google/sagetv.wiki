@@ -15,7 +15,7 @@ Schedules Direct EPG support is currently a beta feature in SageTV. This means t
     * Subsequent selections of this option will give you the option to continue with your saved username and password or change them.
 
 ## How do I add a new lineup to my Schedules Direct account?
-**Do not add lineups to your account via your account page on the Schedules Direct website. That is for programs that use the legacy service and they will not show up in SageTV. Only add/remove lineups using the SageTV UI.**
+**Do not add lineups to your account via your account page on the Schedules Direct website. That is for programs that use the legacy service and they will not show up in SageTV because SageTV uses the JSON service. Only add/remove lineups using the SageTV UI.**
 
 If you have never used Schedules Direct before, you will need to at the very least add one lineup to your account using SageTV. You must add any lineups you want to be able to receive guide data for to your account before you will be able to receive guide data for those lineups. These steps assume that you are already [logged into your account through SageTV](#how-do-i-configure-sagetv-to-use-schedules-direct) and you are on the screen showing the lineups currently added to your account.
 
