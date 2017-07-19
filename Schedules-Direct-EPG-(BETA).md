@@ -3,6 +3,7 @@ Schedules Direct EPG support is currently a beta feature in SageTV. This means t
 ## What do I need to get started?
 * An active Schedules Direct subscription or trial.
   * Visit the Schedules Direct [website](http://www.schedulesdirect.org/) to sign up.
+  * SageTV uses the JSON service (not SD-DD/legacy). Do not add lineups to your account via your account page on the Schedules Direct website, they will not show up in SageTV.
 * SageTV 9.0.8.423 or greater installed.
 
 ## How do I configure SageTV to use Schedules Direct?
