@@ -1,5 +1,7 @@
 Schedules Direct EPG support is currently a beta feature in SageTV. This means that while the code has been tested and is working, you may encounter problems that will require enabling and collecting logs. Usage may also result in missing EPG data, airings or entire channels. I recommend [turning on logging](https://forums.sagetv.com/forums/showthread.php?p=149076#post149076) before attempting to use this feature.
 
+The first EPG update can take anywhere between a few minutes to several hours depending on the number of days available for your lineup, number of enabled channels, ISP and computer performance. While this first update is in progress, your schedule might be missing some or all of your favorites. Any changes you make to the lineup while the EPG update is in progress can cause the update to restart from the beginning. After the update has completed, the process that searches for favorites will start and you should have a complete schedule with your favorites in less than 30 minutes.
+
 ## What do I need to get started?
 * An active Schedules Direct subscription or trial.
   * Visit the Schedules Direct [website](http://www.schedulesdirect.org/) to sign up.
@@ -15,7 +17,7 @@ Schedules Direct EPG support is currently a beta feature in SageTV. This means t
     * Subsequent selections of this option will give you the option to continue with your saved username and password or change them.
 
 ## How do I add a new lineup to my Schedules Direct account?
-**Do not add lineups to your account via your account page on the Schedules Direct website. That is for programs that use the legacy service and they will not show up in SageTV because SageTV uses the JSON service. Only add/remove lineups using the SageTV UI.**
+**Do not add lineups to your account via your account page on the Schedules Direct website.** That is for programs that use the legacy service and they will not show up in SageTV because SageTV uses the JSON service. Only add/remove lineups using the SageTV UI.
 
 If you have never used Schedules Direct before, you will need to at the very least add one lineup to your account using SageTV. You must add any lineups you want to be able to receive guide data for to your account before you will be able to receive guide data for those lineups. These steps assume that you are already [logged into your account through SageTV](#how-do-i-configure-sagetv-to-use-schedules-direct) and you are on the screen showing the lineups currently added to your account.
 
