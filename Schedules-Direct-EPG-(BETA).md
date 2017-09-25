@@ -98,5 +98,5 @@ This will enable full logging of all communications between Schedules Direct and
 
 ## Known Issues
 * Grey-scale channel logos are green and half-width.
-   * On Windows, you will need to re-compile ImageLoader.dll or wait for the next Windows release of SageTV.
-   * On Linux, you will need to upgrade to SageTV 9.0.8.423 or greater.
+   * On Windows, you will need to upgrade to SageTV 9.1.7 or greater.
+   * On Linux, you will need to upgrade to SageTV 9.0.8 or greater.
