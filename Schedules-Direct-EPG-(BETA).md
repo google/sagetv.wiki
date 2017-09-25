@@ -88,7 +88,7 @@ This will enable full logging of all communications between Schedules Direct and
 ## Default Settings
 * By default the program IDs (External IDs) are converted into the format that SageTV's original built in EPG (WarlockRipper) provides so if you are converting from that EPG solution over to Schedules Direct, you should have very few issues with previously watched recordings being scheduled to record again.
   * You can disable this behavior by changing `sdepg_core/sagetv_compat=true` to `sdepg_core/sagetv_compat=false` in Sage.properties.
-* When channels numbers are downloaded from Schedules Direct and are less than 100, they are prepended with zeros (Ex. 001). By default, those prepended zeros are removed.
+* When channel numbers are downloaded from Schedules Direct and are less than 100, they are prepended with zeros (Ex. 001). By default, those prepended zeros are removed.
   * You can disable this behavior by changing `sdepg_core/remove_leading_zeros=true` to `sdepg_core/remove_leading_zeros=false` in Sage.properties.
 * Schedules Direct can provide an alternative channel logo for many channels. The alternative logo is often lighter colors and may provide better contrast on darker backgrounds. If an alternative logo does not exist for a channel, the default logo will be used.
   * You need to be running SageTV 9.1.0 or greater.
